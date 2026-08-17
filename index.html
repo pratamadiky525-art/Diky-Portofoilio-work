@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIKY PRATAMA | Operations & Business Communication Specialist</title>
+  
+  <!-- Dynamic Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%232563EB%22></rect><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22central%22 text-anchor=%22middle%22 font-size=%2245%22 font-family=%22Arial%22 font-weight=%22bold%22 fill=%22white%22>DP</text></svg>">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              blue: '#2563EB',
+              lightBlue: '#EFF6FF',
+              dark: '#0F172A',
+              muted: '#64748B',
+              bg: '#F8FAFC'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #F8FAFC;
+      color: #0F172A;
+    }
+    .smooth-shadow {
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    }
+    .smooth-shadow-hover:hover {
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+      transform: translateY(-4px);
+    }
+    #backToTop.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-brand-blue selection:text-white">
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-6xl mx-auto flex items-center justify-between py-4 px-6 md:px-12">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg bg-brand-blue text-white flex items-center justify-center font-bold text-sm tracking-wider shadow-sm">
+          DP
+        </div>
+        <span class="font-bold text-base tracking-wider text-brand-dark">DIKY PRATAMA</span>
+      </a>
+      
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-brand-muted">
+        <a href="#about" class="hover:text-brand-blue transition-colors">About</a>
+        <a href="#toolkit" class="hover:text-brand-blue transition-colors">Toolkit</a>
+        <a href="#showcase" class="hover:text-brand-blue transition-colors">Showcase</a>
+        <a href="#experience" class="hover:text-brand-blue transition-colors">Experience</a>
+      </div>
+
+      <div class="hidden md:flex items-center gap-4">
+        <!-- TOMBOL GANTI BAHASA KE INDONESIA -->
+        <span class="text-brand-blue font-bold text-sm">EN</span>
+        <a href="index-id.html" class="text-sm font-bold text-slate-400 hover:text-brand-blue transition-colors">ID</a>
+        
+        <a href="#contact" class="px-5 py-2.5 rounded-full bg-brand-lightBlue hover:bg-brand-blue hover:text-white text-brand-blue text-sm font-bold transition-all border border-blue-200">
+          Contact Me
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobileMenuBtn" class="md:hidden text-brand-dark focus:outline-none p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-200 absolute w-full left-0 shadow-lg">
+      <div class="flex flex-col px-6 py-4 space-y-4 font-medium text-brand-muted text-sm">
+        <a href="#about" class="mobile-link hover:text-brand-blue">About</a>
+        <a href="#toolkit" class="mobile-link hover:text-brand-blue">Toolkit</a>
+        <a href="#showcase" class="mobile-link hover:text-brand-blue">Showcase</a>
+        <a href="#experience" class="mobile-link hover:text-brand-blue">Experience</a>
+        <div class="border-t border-slate-100 pt-3 flex gap-4">
+          <span class="font-bold text-brand-blue">English (EN)</span>
+          <a href="index-id.html" class="font-bold text-slate-400 hover:text-brand-blue">Indonesia (ID)</a>
+        </div>
+        <a href="#contact" class="mobile-link text-brand-blue font-bold pt-2">Contact Me</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION WITH PROFILE PHOTO -->
+  <header id="about" class="max-w-6xl mx-auto px-6 md:px-12 pt-16 pb-20">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      
+      <!-- Left Column: Bio & Headline -->
+      <div data-aos="fade-right" class="order-2 lg:order-1 mt-8 lg:mt-0">
+        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-medium text-slate-600 mb-6 smooth-shadow">
+          <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+          <span>Available for Roles in Jakarta & Bandung | Willing to Relocate</span>
+        </div>
+
+        <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight text-brand-dark leading-tight mb-6">
+          DIKY <br>
+          <span class="text-brand-blue">PRATAMA</span>
+        </h1>
+
+        <p class="text-base text-brand-muted leading-relaxed mb-8 max-w-lg">
+          English Diploma graduate from <strong class="text-brand-dark">Politeknik Negeri Bandung</strong> specializing in administrative operations, compliance documentation, database auditing, and professional business correspondence.
+        </p>
+
+        <div class="flex flex-wrap gap-3">
+          <a href="#contact" class="px-6 py-3 rounded-xl bg-brand-blue text-white font-bold text-sm hover:bg-blue-700 transition-all shadow-md">
+            Get in Touch
+          </a>
+          <a href="https://drive.google.com/file/d/1L3BmjQwImAgukA_gtnvth0xmDhldSTvu/view?usp=drive_link" target="_blank" class="px-6 py-3 rounded-xl bg-slate-800 text-white font-bold text-sm hover:bg-slate-900 transition-all shadow-md flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            Download Resume
+          </a>
+          <a href="#showcase" class="px-6 py-3 rounded-xl bg-white border border-slate-200 text-brand-dark font-bold text-sm hover:bg-slate-50 transition-all smooth-shadow hidden sm:block">
+            View Showcase
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: Profile Image Card -->
+      <div data-aos="fade-left" class="order-1 lg:order-2 flex justify-center lg:justify-end">
+        <div class="relative w-full max-w-[320px] group pt-4 lg:pt-0">
+          <div class="w-full aspect-[3/4] rounded-2xl overflow-hidden border-4 border-white smooth-shadow relative bg-white">
+            <img 
+              src="https://lh3.googleusercontent.com/u/0/d/1b5IJ5IDCR3dIurasBV0pkjvz1ckseTNc" 
+              alt="Diky Pratama" 
+              class="w-full h-full object-cover object-top hover:scale-105 transition-all duration-700"
+            />
+          </div>
+          <div class="absolute -bottom-6 -left-6 bg-white border border-slate-100 p-4 rounded-xl smooth-shadow z-10 transition-transform duration-500 group-hover:-translate-y-2">
+            <p class="text-[10px] uppercase tracking-wider text-brand-muted font-bold">Field Experience</p>
+            <p class="text-sm font-bold text-brand-dark">Event Operations & Admin</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- METRICS STRIP -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-20 mt-12 border-t border-slate-200" data-aos="fade-up">
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 smooth-shadow transition-all duration-300">
+        <div class="text-3xl font-extrabold text-brand-blue mb-1">1,000+</div>
+        <div class="text-xs uppercase tracking-wider text-brand-dark font-bold mb-2">Data Entries Managed</div>
+        <p class="text-xs text-brand-muted">99%+ accuracy rate using MS Excel (VLOOKUP & Pivot Tables).</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 smooth-shadow transition-all duration-300">
+        <div class="text-3xl font-extrabold text-brand-dark mb-1">TOEIC <span class="text-brand-blue text-xl">Adv.</span></div>
+        <div class="text-xs uppercase tracking-wider text-brand-dark font-bold mb-2">Business English</div>
+        <p class="text-xs text-brand-muted">Fluent in written correspondence, terminology, and professional translation.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 smooth-shadow transition-all duration-300">
+        <div class="text-3xl font-extrabold text-brand-blue mb-1">500+</div>
+        <div class="text-xs uppercase tracking-wider text-brand-dark font-bold mb-2">Guests & Logistics</div>
+        <p class="text-xs text-brand-muted">Coordinated catering crews, banquet setups, and hospitality standards.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- TECHNICAL TOOLKIT -->
+  <section id="toolkit" class="max-w-6xl mx-auto px-6 md:px-12 py-16">
+    <div class="mb-10 text-center md:text-left" data-aos="fade-up">
+      <span class="text-xs font-bold text-brand-blue uppercase tracking-widest">Skill Stack</span>
+      <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-brand-dark mt-2">Technical Toolkit</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 smooth-shadow transition-all duration-300 flex flex-col justify-between hover:-translate-y-1" data-aos="fade-up" data-aos-delay="100">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center text-xl mb-4">📊</div>
+          <h3 class="font-bold text-base text-brand-dark mb-2">Data & Compliance</h3>
+          <p class="text-xs text-brand-muted leading-relaxed mb-6">Database management, internal auditing, and employee records archival.</p>
+        </div>
+        <div class="flex flex-wrap gap-1.5 pt-4 border-t border-slate-100">
+          <span class="px-2.5 py-1 bg-slate-50 text-slate-600 text-[10px] font-semibold rounded-md border border-slate-200">MS Excel (VLOOKUP)</span>
+          <span class="px-2.5 py-1 bg-slate-50 text-slate-600 text-[10px] font-semibold rounded-md border border-slate-200">Pivot Tables</span>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 smooth-shadow transition-all duration-300 flex flex-col justify-between hover:-translate-y-1" data-aos="fade-up" data-aos-delay="200">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center text-xl mb-4">⚙️</div>
+          <h3 class="font-bold text-base text-brand-dark mb-2">Operations & Logistics</h3>
+          <p class="text-xs text-brand-muted leading-relaxed mb-6">Event logistics, catering crew leadership, and function room coordination.</p>
+        </div>
+        <div class="flex flex-wrap gap-1.5 pt-4 border-t border-slate-100">
+          <span class="px-2.5 py-1 bg-slate-50 text-slate-600 text-[10px] font-semibold rounded-md border border-slate-200">Team Leadership</span>
+          <span class="px-2.5 py-1 bg-slate-50 text-slate-600 text-[10px] font-semibold rounded-md border border-slate-200">Hospitality Ops</span>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 smooth-shadow transition-all duration-300 flex flex-col justify-between hover:-translate-y-1" data-aos="fade-up" data-aos-delay="300">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center text-xl mb-4">💬</div>
+          <h3 class="font-bold text-base text-brand-dark mb-2">Communication Accuracy</h3>
+          <p class="text-xs text-brand-muted leading-relaxed mb-6">Applying linguistic cohesion and structural translation techniques to ensure absolute communicative precision.</p>
+        </div>
+        <div class="flex flex-wrap gap-1.5 pt-4 border-t border-slate-100">
+          <span class="px-2.5 py-1 bg-slate-50 text-slate-600 text-[10px] font-semibold rounded-md border border-slate-200">Business English</span>
+          <span class="px-2.5 py-1 bg-slate-50 text-slate-600 text-[10px] font-semibold rounded-md border border-slate-200">Linguistic Detail</span>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 smooth-shadow transition-all duration-300 flex flex-col justify-between hover:-translate-y-1" data-aos="fade-up" data-aos-delay="400">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center text-xl mb-4">🎨</div>
+          <h3 class="font-bold text-base text-brand-dark mb-2">Creative & Content</h3>
+          <p class="text-xs text-brand-muted leading-relaxed mb-6">Short-form video production, graphic collaterals, and campaign materials.</p>
+        </div>
+        <div class="flex flex-wrap gap-1.5 pt-4 border-t border-slate-100">
+          <span class="px-2.5 py-1 bg-slate-50 text-slate-600 text-[10px] font-semibold rounded-md border border-slate-200">CapCut Video</span>
+          <span class="px-2.5 py-1 bg-slate-50 text-slate-600 text-[10px] font-semibold rounded-md border border-slate-200">Canva / Design</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SHOWCASE & MULTIMEDIA PROJECTS -->
+  <section id="showcase" class="max-w-6xl mx-auto px-6 md:px-12 py-16 bg-blue-50/50">
+    <div class="mb-10 text-center md:text-left" data-aos="fade-up">
+      <span class="text-xs font-bold text-brand-blue uppercase tracking-widest">Showcase</span>
+      <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-brand-dark mt-2">Featured Production</h2>
+      <p class="text-sm text-brand-muted mt-2">Click cards to view full assets on Google Drive.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- VIDEO CARD -->
+      <a href="https://drive.google.com/file/d/1-K7gMdqyryjMS4g43NfcZA6Uxbz19epd/view?usp=drive_link" target="_blank" class="bg-white rounded-2xl border border-slate-200 smooth-shadow smooth-shadow-hover overflow-hidden flex flex-col group cursor-pointer" data-aos="fade-up" data-aos-delay="100">
+        <div class="w-full bg-slate-100 aspect-[9/16] max-h-[380px] overflow-hidden relative">
+          <!-- iFrame Preview -->
+          <iframe src="https://drive.google.com/file/d/1-K7gMdqyryjMS4g43NfcZA6Uxbz19epd/preview" class="w-full h-full border-0 pointer-events-none" allow="autoplay"></iframe>
+          <div class="absolute inset-0 bg-transparent"></div>
+        </div>
+        <div class="p-6 flex flex-col flex-grow">
+          <div class="flex flex-wrap gap-2 mb-3">
+            <span class="text-[10px] font-bold px-2.5 py-1 rounded-md bg-brand-lightBlue text-brand-blue uppercase border border-blue-100">Video / Reels</span>
+          </div>
+          <h3 class="font-bold text-base text-brand-dark mb-2 group-hover:text-brand-blue transition-colors">Ibis Hotel Promotional Campaign</h3>
+          <p class="text-xs text-brand-muted">Produced 8 promotional reels, event documentation, and presentation materials for the General Manager.</p>
+        </div>
+      </a>
+
+      <!-- POSTER CARD -->
+      <a href="https://drive.google.com/file/d/12a-t311_qbLgKdNE9-tA_fhT86umDGHu/view?usp=drive_link" target="_blank" class="bg-white rounded-2xl border border-slate-200 smooth-shadow smooth-shadow-hover overflow-hidden flex flex-col group cursor-pointer" data-aos="fade-up" data-aos-delay="200">
+        <div class="w-full bg-slate-100 aspect-[4/5] max-h-[380px] overflow-hidden relative flex items-center justify-center">
+          <img src="https://lh3.googleusercontent.com/u/0/d/12a-t311_qbLgKdNE9-tA_fhT86umDGHu" alt="Poster Design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+        </div>
+        <div class="p-6 flex flex-col flex-grow">
+          <div class="flex flex-wrap gap-2 mb-3">
+            <span class="text-[10px] font-bold px-2.5 py-1 rounded-md bg-brand-lightBlue text-brand-blue uppercase border border-blue-100">Graphic Design</span>
+          </div>
+          <h3 class="font-bold text-base text-brand-dark mb-2 group-hover:text-brand-blue transition-colors">Promotional Poster Collaterals</h3>
+          <p class="text-xs text-brand-muted">Designed high-conversion promotional layouts, notices, and campaign brand collaterals.</p>
+        </div>
+      </a>
+
+      <!-- PHOTO CARD -->
+      <a href="https://drive.google.com/file/d/1f7hmxBwk2p-WLN-HKzbcCY5awxigbQa9/view?usp=drive_link" target="_blank" class="bg-white rounded-2xl border border-slate-200 smooth-shadow smooth-shadow-hover overflow-hidden flex flex-col group cursor-pointer" data-aos="fade-up" data-aos-delay="300">
+        <div class="w-full bg-slate-100 aspect-[4/5] max-h-[380px] overflow-hidden relative flex items-center justify-center">
+          <img src="https://lh3.googleusercontent.com/u/0/d/1f7hmxBwk2p-WLN-HKzbcCY5awxigbQa9" alt="Event Coverage" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+        </div>
+        <div class="p-6 flex flex-col flex-grow">
+          <div class="flex flex-wrap gap-2 mb-3">
+            <span class="text-[10px] font-bold px-2.5 py-1 rounded-md bg-brand-lightBlue text-brand-blue uppercase border border-blue-100">Operations</span>
+          </div>
+          <h3 class="font-bold text-base text-brand-dark mb-2 group-hover:text-brand-blue transition-colors">Event Logistics & Operations</h3>
+          <p class="text-xs text-brand-muted">Managed buffet logistics, hygiene safety, and banquet staging for 500+ guests.</p>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- NEW BUTTON FOR FULL ARCHIVE -->
+    <div class="mt-12 text-center" data-aos="fade-up">
+      <a href="https://drive.google.com/drive/folders/1PSEp7QdCyzX5mTt9f_aMEk-t8xo1aT_W?usp=sharing" target="_blank" class="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-white border border-slate-200 text-brand-dark font-bold text-sm hover:bg-brand-blue hover:text-white hover:border-brand-blue transition-all smooth-shadow">
+        View Full Portfolio Archive
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+      </a>
+    </div>
+
+  </section>
+
+  <!-- WORK EXPERIENCE -->
+  <section id="experience" class="max-w-6xl mx-auto px-6 md:px-12 py-16">
+    <div class="mb-10 text-center md:text-left" data-aos="fade-up">
+      <span class="text-xs font-bold text-brand-blue uppercase tracking-widest">Experience</span>
+      <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-brand-dark mt-2">Work History</h2>
+    </div>
+
+    <div class="space-y-6">
+      
+      <div class="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 smooth-shadow" data-aos="fade-up">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="font-bold text-xl text-brand-dark">Catering Services Team Leader</h3>
+            <p class="text-brand-blue text-sm font-semibold mt-1">Minime Management — Bandung, West Java</p>
+          </div>
+          <span class="text-xs font-medium text-slate-500 bg-slate-50 px-3 py-1 rounded-full border border-slate-200">Feb 2020 – Present</span>
+        </div>
+        <ul class="text-sm text-brand-muted space-y-2 list-disc list-inside">
+          <li>Led a catering team of 10–15 personnel serving up to 500+ guests across large events.</li>
+          <li>Arranged function rooms and set up 3–5 buffet tables per event for smooth traffic and replenishment.</li>
+          <li>Maintained 100% cleanliness and food safety protocols under strict event timelines.</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 smooth-shadow" data-aos="fade-up">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="font-bold text-xl text-brand-dark">Field Education Consultant (OJT)</h3>
+            <p class="text-brand-blue text-sm font-semibold mt-1">Ruangguru (PT Ruang Raya Indonesia) — Bandung</p>
+          </div>
+          <span class="text-xs font-medium text-slate-500 bg-slate-50 px-3 py-1 rounded-full border border-slate-200">Jun 2026 – Jul 2026</span>
+        </div>
+        <ul class="text-sm text-brand-muted space-y-2 list-disc list-inside">
+          <li>Delivered direct client product presentations to over 50 clients with a 90% satisfaction score.</li>
+          <li>Conducted daily consultations via phone and WhatsApp with 20+ prospective clients.</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 smooth-shadow" data-aos="fade-up">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="font-bold text-xl text-brand-dark">Marketing & Communication Intern</h3>
+            <p class="text-brand-blue text-sm font-semibold mt-1">Ibis Bandung Pasteur Hotel — Bandung</p>
+          </div>
+          <span class="text-xs font-medium text-slate-500 bg-slate-50 px-3 py-1 rounded-full border border-slate-200">Jul 2025 – Aug 2025</span>
+        </div>
+        <ul class="text-sm text-brand-muted space-y-2 list-disc list-inside">
+          <li>Maintained a centralized database of 1,000+ guest records in Excel using VLOOKUP and Pivot Tables.</li>
+          <li>Handled professional customer service correspondence for 50+ inquiries daily.</li>
+          <li>Led a 3-member team compiling marketing evaluations and presentation slides for the General Manager.</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 smooth-shadow" data-aos="fade-up">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="font-bold text-xl text-brand-dark">Compliance Administration Intern</h3>
+            <p class="text-brand-blue text-sm font-semibold mt-1">PT Sansan Saudaratex Jaya — Cimahi</p>
+          </div>
+          <span class="text-xs font-medium text-slate-500 bg-slate-50 px-3 py-1 rounded-full border border-slate-200">Jul 2022 – Sep 2022</span>
+        </div>
+        <ul class="text-sm text-brand-muted space-y-2 list-disc list-inside">
+          <li>Managed, verified, and archived payroll, overtime, and compliance data for 1,000+ employees.</li>
+          <li>Ensured 0% data discrepancies during daily internal enterprise system entry for audit readiness.</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LEADERSHIP & ORGANIZATION -->
+  <section class="max-w-6xl mx-auto px-6 md:px-12 py-12">
+    <div class="mb-10 text-center md:text-left" data-aos="fade-up">
+      <span class="text-xs font-bold text-brand-blue uppercase tracking-widest">Leadership</span>
+      <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-brand-dark mt-2">Organization Experience</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 smooth-shadow" data-aos="fade-right">
+        <h3 class="font-bold text-lg text-brand-dark">Head of Extracurricular Division</h3>
+        <p class="text-brand-blue text-xs font-semibold mt-1 mb-3">HIMARIS Politeknik Negeri Bandung</p>
+        <ul class="text-sm text-brand-muted space-y-2 list-disc list-inside">
+          <li>Led the division in organizing bonding and sports activities (football, badminton, swimming) for students.</li>
+          <li>Managed the department's football team for "Piala Listrik" (scheduling, booking, and training sessions).</li>
+          <li>Administered team finances, actively tracking cash inflows and outflows.</li>
+        </ul>
+      </div>
+      
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 smooth-shadow" data-aos="fade-left">
+        <h3 class="font-bold text-lg text-brand-dark">Sponsorship Staff</h3>
+        <p class="text-brand-blue text-xs font-semibold mt-1 mb-3">Annual English Competition (AECP)</p>
+        <ul class="text-sm text-brand-muted space-y-2 list-disc list-inside">
+          <li>Contributed to funding for a provincial-level English competition across West Java.</li>
+          <li>Generated over IDR 2,100,000 in additional event funds by managing daily sales.</li>
+          <li>Researched and compiled comprehensive databases of potential corporate sponsors and partners.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREDENTIALS & ACADEMICS -->
+  <section id="credentials" class="max-w-6xl mx-auto px-6 md:px-12 py-16 bg-blue-50/50">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      
+      <div class="bg-white p-8 rounded-2xl border border-slate-200 smooth-shadow" data-aos="fade-right">
+        <span class="text-xs font-bold text-brand-blue uppercase tracking-widest">Education</span>
+        <h3 class="font-bold text-2xl text-brand-dark mt-2 mb-2">Politeknik Negeri Bandung</h3>
+        <p class="text-sm text-slate-700 font-semibold mb-4">Diploma III (D3) in English (Aug 2023 – Jul 2026)</p>
+        <p class="text-sm text-brand-muted leading-relaxed mb-6">
+          Coursework: Business Correspondence, Professional Translation, Administrative Documentation, Public Speaking.
+        </p>
+        <div class="pt-5 border-t border-slate-100">
+          <p class="text-xs font-bold text-brand-blue mb-1">Top Achievement</p>
+          <p class="text-sm text-slate-600">🥇 1st Place Winner – Cimahi City Sundanese Storytelling Competition.</p>
+        </div>
+      </div>
+
+      <div class="bg-white p-8 rounded-2xl border border-slate-200 smooth-shadow" data-aos="fade-left">
+        <span class="text-xs font-bold text-brand-blue uppercase tracking-widest">Certifications</span>
+        <h3 class="font-bold text-2xl text-brand-dark mt-2 mb-5">Verified Accreditations</h3>
+        <ul class="text-sm text-slate-600 space-y-3">
+          <li class="flex items-center gap-3"><div class="w-5 h-5 rounded bg-blue-50 text-brand-blue flex items-center justify-center font-bold text-[10px]">✓</div> <strong>Microsoft Office Specialist (MOS)</strong></li>
+          <li class="flex items-center gap-3"><div class="w-5 h-5 rounded bg-blue-50 text-brand-blue flex items-center justify-center font-bold text-[10px]">✓</div> <strong>TOEIC Advanced English Proficiency</strong></li>
+          <li class="flex items-center gap-3"><div class="w-5 h-5 rounded bg-blue-50 text-brand-blue flex items-center justify-center font-bold text-[10px]">✓</div> Basic Data Analysis with MS Excel (Pintaar.id)</li>
+          <li class="flex items-center gap-3"><div class="w-5 h-5 rounded bg-blue-50 text-brand-blue flex items-center justify-center font-bold text-[10px]">✓</div> Table Manner Course (GH Universal Hotel)</li>
+          <li class="flex items-center gap-3"><div class="w-5 h-5 rounded bg-blue-50 text-brand-blue flex items-center justify-center font-bold text-[10px]">✓</div> Public Speaking Webinar (Qubisa.com)</li>
+          <li class="flex items-center gap-3"><div class="w-5 h-5 rounded bg-blue-50 text-brand-blue flex items-center justify-center font-bold text-[10px]">✓</div> Search Engine Optimization (Ideakraf)</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT / FOOTER -->
+  <footer id="contact" class="max-w-6xl mx-auto px-6 md:px-12 pt-16 pb-24 text-center">
+    <div class="bg-brand-dark p-10 md:p-16 rounded-3xl smooth-shadow" data-aos="zoom-in">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-5">
+        Let's Connect.
+      </h2>
+      <p class="text-sm text-slate-300 max-w-lg mx-auto mb-8 leading-relaxed">
+        Available for administrative operations, customer relations, and business communication roles across Bandung and Jakarta.
+      </p>
+      
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="mailto:contact.dikypratama@gmail.com" class="px-8 py-3.5 rounded-xl bg-brand-blue text-white font-bold text-sm hover:bg-blue-600 transition-all shadow-md">
+          Email Me
+        </a>
+        <a href="https://wa.me/6281221145398" target="_blank" class="px-8 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm border border-slate-700 transition-all flex items-center gap-2">
+          WhatsApp
+        </a>
+        <a href="https://www.linkedin.com/in/dikypratama9/" target="_blank" class="px-8 py-3.5 rounded-xl bg-[#0077b5] hover:bg-[#005582] text-white font-bold text-sm transition-all shadow-md flex items-center gap-2">
+          LinkedIn
+        </a>
+      </div>
+
+      <p class="text-xs text-slate-500 mt-12">
+        © 2026 Diky Pratama. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="fixed bottom-8 right-8 bg-brand-blue text-white p-3 rounded-full shadow-lg opacity-0 pointer-events-none transition-all duration-300 hover:bg-blue-700 z-50 focus:outline-none translate-y-10" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path></svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true, easing: 'ease-out-cubic' });
+
+    // Back to top functionality
+    window.addEventListener('scroll', () => {
+      const btn = document.getElementById('backToTop');
+      if (window.scrollY > 300) {
+        btn.classList.add('show');
+        btn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-10');
+      } else {
+        btn.classList.remove('show');
+        btn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-10');
+      }
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+  </script>
+</body>
+</html>
